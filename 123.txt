@@ -1,0 +1,26 @@
+persistent systems-- fixed systems
+no persistent systems--floating
+printer issues,
+outlook issues
+storage issues
+slowness issues
+checking vm health
+password issues
+
+Difference between incident and sla
+
+An incident is an unplanned interruption or degradation of a service, while a Service Level Agreement (SLA) is a contract between a service provider and a customer that defines the agreed-upon standards for service delivery and the acceptable response and resolution times for incidents. In essence, the SLA sets the rules and expectations, and the incident is the event that triggers those rules.
+
+Task
+ 
+task is a specific, planned piece of work that can be a component of an incident
+
+
+
+What are three types of SLA?
+
+The three main types of Service Level Agreements (SLAs) are Customer-Based SLAs, Service-Based SLAs, and Multi-Level SLAs. Customer-based SLAs focus on a single client and their specific needs, service-based SLAs define the standards for a service provided to multiple customers, and multi-level SLAs combine elements of both.
+P1 (Critical):
+P2 (High):
+P3 (Medium):
+P4 (Low):
